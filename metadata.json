@@ -1,0 +1,6 @@
+{
+  "name": "FADY CHESS AI MAX",
+  "description": "A professional chess platform powered by Stockfish 19 WASM featuring real-time Multi-PV analysis, Human vs Computer play, Game Review, Opening Explorer, Tactical Training, Statistics, and full Arabic/English RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
